@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KHOD HEDA MEN JAM3YEH</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #0d0d0d;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+        img {
+            max-width: 90%;
+            max-height: 70vh;
+            height: auto;
+        }
+        .message {
+            margin-top: 24px;
+            font-size: clamp(24px, 5vw, 56px);
+            font-weight: 900;
+            letter-spacing: 3px;
+        }
+        .message span {
+            display: inline-block;
+            color: var(--c);
+            text-shadow: 
+                0 0 5px #fff,
+                0 0 12px var(--c),
+                0 0 25px var(--c),
+                0 0 45px var(--c);
+            animation: lightning 1.8s infinite alternate;
+        }
+        @keyframes lightning {
+            0%, 18%, 22%, 25%, 53%, 57%, 100% {
+                opacity: 1;
+                text-shadow: 
+                    0 0 5px #fff,
+                    0 0 12px var(--c),
+                    0 0 25px var(--c),
+                    0 0 45px var(--c);
+            }
+            20%, 24%, 55% {
+                opacity: 0.4;
+                text-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <img src="KHODD.jpg" alt="KHOD HEDA MEN JAM3YEH">
+    <div class="message">
+        <span style="--c: #ff0055; animation-delay: 0.1s;">K</span>
+        <span style="--c: #ff7700; animation-delay: 0.4s;">H</span>
+        <span style="--c: #ffdd00; animation-delay: 0.2s;">O</span>
+        <span style="--c: #00ff66; animation-delay: 0.7s;">D</span>
+        &nbsp;
+        <span style="--c: #00ddff; animation-delay: 0.3s;">H</span>
+        <span style="--c: #3366ff; animation-delay: 0.6s;">E</span>
+        <span style="--c: #aa00ff; animation-delay: 0.1s;">D</span>
+        <span style="--c: #ff00aa; animation-delay: 0.5s;">A</span>
+        &nbsp;
+        <span style="--c: #ff3333; animation-delay: 0.8s;">M</span>
+        <span style="--c: #ffaa00; animation-delay: 0.2s;">E</span>
+        <span style="--c: #ccff00; animation-delay: 0.4s;">N</span>
+        &nbsp;
+        <span style="--c: #00ffaa; animation-delay: 0.6s;">J</span>
+        <span style="--c: #00aaff; animation-delay: 0.3s;">A</span>
+        <span style="--c: #6633ff; animation-delay: 0.9s;">M</span>
+        <span style="--c: #ff00ff; animation-delay: 0.1s;">3</span>
+        <span style="--c: #ff4488; animation-delay: 0.5s;">Y</span>
+        <span style="--c: #00ffcc; animation-delay: 0.7s;">E</span>
+        <span style="--c: #ffff33; animation-delay: 0.2s;">H</span>
+    </div>
+</body>
+</html>
